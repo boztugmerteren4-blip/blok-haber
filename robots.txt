@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boztugmerteren4-blip.github.io/blok-haber/sitemap.xml
