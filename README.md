@@ -1,11 +1,12 @@
 # Blok Haber
 
-Türkçe, mobil uyumlu Roblox haberleri için statik web sitesi.
+Mobil uyumlu Roblox haberleri ve etkinlik takvimi.
 
-## Önizleme
-`index.html` dosyasını tarayıcıda açın.
+## Otomatik yenileme
 
-## Google'da yayınlama
-Bu klasör statik site dosyalarını içerir. Google Arama'da bulunması için sitenin önce herkese açık bir web adresinde barındırılması, ardından Google Search Console'da alan adının doğrulanıp site haritasının gönderilmesi gerekir. Google Sites tercih edilirse tasarım Google Sites'a aktarılmalıdır; bu HTML doğrudan Google Sites'a yüklenmez.
+GitHub Actions workflow'u gunde dort kez Roblox Developer Forum duyurularini ve Roblox Creator Events sayfasindaki gelecek etkinlikleri kontrol eder. Degisiklik varsa `news.json` ve `events.json` dosyalarini yeniler. GitHub Pages bu commit'ten sonra siteyi yeniden yayinlar. Takvimdeki secili oyun etkinlikleri resmi oyun sayfasina baglanir ve manuel olarak kontrol edilmelidir.
 
-Haber kartları Roblox'un resmî haber merkezi ve Developer Forum'una bağlanır. Site bağımsızdır ve Roblox ile bağlantılı değildir.
+Workflow: `.github/workflows/refresh-roblox.yml`
+Guncelleyici: `scripts/update_sources.py`
+
+Ilk kez etkinlestirmek icin bu dosyalar `main` dalina yuklenmeli ve GitHub Actions etkin olmalidir.
